@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Chrome profile(登录态,含敏感信息,切勿提交)
+oa-kpi-fill/.chrome_profile/
+
+# 运行时生成的 wiki dump
+oa-kpi-fill/wiki_*.txt
+oa-kpi-fill/wiki_*.html
+oa-kpi-fill/wiki_*.png
+oa-kpi-fill/mykpi_list.*
+
+# 运行时生成的指令文件(含个人绩效分数)
+oa-kpi-fill/*_instr.json
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
